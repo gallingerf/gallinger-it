@@ -25,6 +25,8 @@ gallinger-it/
 ├── index.html          # Startseite
 ├── impressum.html      # Impressum
 ├── datenschutz.html    # Datenschutzerklärung
+├── dicom-kamera-datenschutz.html  # Datenschutzerklärung der Android-App DICOM-Kamera (Adresse steht im Play Store,
+│                       # nicht im Menü verlinkt, nicht umbenennen; Inhalt gehört zum Projekt C:\projects\DICOM-Kamera)
 ├── 404.html            # Fehlerseite
 ├── .htaccess           # HTTPS, Weiterleitungen, saubere URLs, Security-Header, PHP-Sperre
 ├── robots.txt, sitemap.xml
