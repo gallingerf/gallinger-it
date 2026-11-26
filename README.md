@@ -25,6 +25,7 @@ gallinger-it/
 ├── index.html          # Startseite
 ├── impressum.html      # Impressum
 ├── datenschutz.html    # Datenschutzerklärung
+├── google0935b4678179600e.html    # Inhabernachweis für die Google Search Console (Play-Entwicklerkonto), nicht löschen
 ├── dicom-kamera-datenschutz.html  # Datenschutzerklärung der Android-App DICOM-Kamera (Adresse steht im Play Store,
 │                       # nicht im Menü verlinkt, nicht umbenennen; Inhalt gehört zum Projekt C:\projects\DICOM-Kamera)
 ├── 404.html            # Fehlerseite
