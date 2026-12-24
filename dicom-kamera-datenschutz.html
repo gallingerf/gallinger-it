@@ -40,9 +40,9 @@
 
     <h2>1. Das Wichtigste in Kürze</h2>
     <ul>
-      <li>Die App überträgt Fotos an genau einen Empfänger: den DICOM-Server, den Sie oder Ihre Einrichtung in der App eintragen.</li>
+      <li>Die App überträgt Fotos und Videos nur an den Server, den Sie oder Ihre Einrichtung in der App eintragen: einen DICOM-Server und, wenn so eingerichtet, einen Ordner im Netzwerk derselben Einrichtung.</li>
       <li>Gallinger IT erhält über die App keine Daten. Es gibt kein Benutzerkonto, keine Werbung, keine Auswertung des Nutzungsverhaltens und keine Verbindung zu Servern des Herstellers.</li>
-      <li>Fotos werden nie in der Galerie des Geräts abgelegt und nach dem bestätigten Versand gelöscht.</li>
+      <li>Fotos und Videos werden nie in der Galerie des Geräts abgelegt und nach dem bestätigten Versand gelöscht.</li>
     </ul>
 
     <hr class="rule">
@@ -59,21 +59,24 @@
     <hr class="rule">
 
     <h2>3. Wer für die Daten verantwortlich ist</h2>
-    <p>Die App ist ein Werkzeug. Welche Fotos aufgenommen werden und an welchen Server sie gehen, bestimmt die Einrichtung, die die App einsetzt, zum Beispiel eine Arztpraxis. Diese Einrichtung ist Verantwortliche im Sinne der Datenschutz-Grundverordnung für die Listen, die ihr Server an die App liefert, und für die Fotos, die sie mit der App aufnimmt und überträgt. Gallinger IT hat auf diese Daten über die App keinen Zugriff.</p>
-    <p>Wenn Sie in einer Einrichtung fotografiert wurden und Fragen zu Ihren Daten haben, wenden Sie sich bitte an diese Einrichtung.</p>
+    <p>Die App ist ein Werkzeug. Welche Fotos und Videos aufgenommen werden und an welchen Server sie gehen, bestimmt die Einrichtung, die die App einsetzt, zum Beispiel eine Arztpraxis. Diese Einrichtung ist Verantwortliche im Sinne der Datenschutz-Grundverordnung für die Listen, die ihr Server an die App liefert, und für die Fotos und Videos, die sie mit der App aufnimmt und überträgt. Gallinger IT hat auf diese Daten über die App keinen Zugriff.</p>
+    <p>Wenn Sie in einer Einrichtung fotografiert oder gefilmt wurden und Fragen zu Ihren Daten haben, wenden Sie sich bitte an diese Einrichtung.</p>
 
     <hr class="rule">
 
     <h2>4. Welche Daten die App verarbeitet</h2>
 
     <h3>Verbindungsdaten</h3>
-    <p>Adresse und Ports des DICOM-Servers sowie der Name des Geräts. Diese Angaben werden bei der Einrichtung eingetragen oder per QR-Code übernommen und nur auf dem Gerät gespeichert.</p>
+    <p>Adresse und Ports des DICOM-Servers sowie der Name des Geräts. Gibt die App Aufnahmen über einen Ordner im Netzwerk zurück, kommen dessen Adresse sowie Name und Kennwort des dafür angelegten Kontos hinzu. Diese Angaben werden bei der Einrichtung eingetragen oder per QR-Code übernommen und nur auf dem Gerät gespeichert, das Kennwort verschlüsselt.</p>
 
     <h3>Arbeitsliste</h3>
-    <p>Die App ruft vom eingetragenen DICOM-Server die Liste des aktuellen Tages ab und zeigt sie an. Je Eintrag sind das Name, Geburtsdatum, Geschlecht, eine Nummer und eine kurze Beschreibung. Die Liste wird nur zur Anzeige im Arbeitsspeicher gehalten und nicht dauerhaft gespeichert. Für einen ausgewählten Eintrag hält die App diese Angaben zusammen mit den Fotos fest, bis die Fotos gesendet oder verworfen sind.</p>
+    <p>Die App ruft vom eingetragenen DICOM-Server die Liste des aktuellen Tages ab und zeigt sie an. Je Eintrag sind das Name, Geburtsdatum, Geschlecht, eine Nummer und eine kurze Beschreibung. Die Liste wird nur zur Anzeige im Arbeitsspeicher gehalten und nicht dauerhaft gespeichert. Für einen ausgewählten Eintrag hält die App diese Angaben zusammen mit den Aufnahmen fest, bis diese gesendet oder verworfen sind.</p>
 
     <h3>Fotos</h3>
-    <p>Fotos entstehen ausschließlich mit der Kamera innerhalb der App. Sie liegen im privaten Speicher der App, auf den andere Apps nicht zugreifen können, und erscheinen nicht in der Galerie des Geräts. Angaben der Kamera wie der Aufnahmeort werden vor dem Versand entfernt. Nach dem bestätigten Versand an den DICOM-Server löscht die App die Fotos vom Gerät. Fotos, die noch nicht gesendet werden konnten, bleiben im Ausgang der App, bis der Versand gelingt oder sie dort gelöscht werden.</p>
+    <p>Fotos entstehen ausschließlich mit der Kamera innerhalb der App. Sie liegen im privaten Speicher der App, auf den andere Apps nicht zugreifen können, und erscheinen nicht in der Galerie des Geräts. Angaben der Kamera wie der Aufnahmeort werden vor dem Versand entfernt. Damit ein Ausdruck zugeordnet werden kann, setzt die App beim Versand Name und Geburtsdatum aus dem gewählten Eintrag sowie Tag und Uhrzeit der Aufnahme sichtbar unter das Foto, bei der Ablage als PDF als Kopfzeile auf jede Seite. Nach dem bestätigten Versand an den Server löscht die App die Fotos vom Gerät. Fotos, die noch nicht gesendet werden konnten, bleiben im Ausgang der App, bis der Versand gelingt oder sie dort gelöscht werden.</p>
+
+    <h3>Videos</h3>
+    <p>Ist die Aufnahme von Videos eingeschaltet, gilt für sie dasselbe wie für Fotos: Sie entstehen nur innerhalb der App, liegen in deren privatem Speicher und werden nach dem bestätigten Versand gelöscht. Videos werden immer ohne Ton aufgenommen und sind höchstens 60 Sekunden lang. Name und Datum stehen nicht im Bild.</p>
 
     <h3>App-Sperre</h3>
     <p>Die PIN wird nicht im Klartext gespeichert, sondern nur als nicht umkehrbarer Prüfwert. Bei der Entsperrung per Fingerabdruck oder Gesicht prüft das Betriebssystem. Die App erhält dabei nur das Ergebnis, keine biometrischen Daten.</p>
@@ -84,17 +87,18 @@
     <hr class="rule">
 
     <h2>5. An wen Daten übertragen werden</h2>
-    <p>Ausschließlich an den DICOM-Server, der in der App eingetragen ist. Übertragen werden die Fotos mit den Angaben des gewählten Eintrags und der Bildbeschreibung sowie, wenn der Server das unterstützt, eine Meldung, dass die Aufnahme abgeschlossen ist. Es gibt keine Übertragung an Gallinger IT, an Werbenetzwerke, Analysedienste oder sonstige Dritte.</p>
-    <p>Die Übertragung erfolgt mit dem DICOM-Protokoll im Netzwerk der Einrichtung. Das Protokoll verschlüsselt in der von der App genutzten Form nicht selbst. Den Schutz der Übertragung stellt das Netzwerk her, etwa ein verschlüsseltes WLAN der Einrichtung. Für den Betrieb außerhalb des eigenen Netzwerks ist die App nicht gedacht.</p>
+    <p>Ausschließlich an den Server, der in der App eingetragen ist. Übertragen werden die Fotos und Videos mit den Angaben des gewählten Eintrags und der Bildbeschreibung sowie, wenn der Server das unterstützt, eine Meldung, dass die Aufnahme abgeschlossen ist. Es gibt keine Übertragung an Gallinger IT, an Werbenetzwerke, Analysedienste oder sonstige Dritte.</p>
+    <p>Je nach Einrichtung gehen die Aufnahmen entweder mit dem DICOM-Protokoll an den DICOM-Server oder als Dateien in einen freigegebenen Ordner auf einem Server der Einrichtung. Im zweiten Fall legt die App zu jeder Aufnahme eine kleine Begleitdatei mit der Nummer des gewählten Eintrags, dem Datum und der Beschreibung ab. Diese Übertragung ist signiert und, soweit der Server es unterstützt, verschlüsselt.</p>
+    <p>Das DICOM-Protokoll, über das auch die Arbeitsliste kommt, verschlüsselt in der von der App genutzten Form nicht selbst. Den Schutz der Übertragung stellt das Netzwerk her, etwa ein verschlüsseltes WLAN der Einrichtung. Für den Betrieb außerhalb des eigenen Netzwerks ist die App nicht gedacht.</p>
 
     <hr class="rule">
 
     <h2>6. Berechtigungen der App</h2>
     <ul>
-      <li><strong>Kamera:</strong> zum Aufnehmen der Fotos und zum Scannen des QR-Codes bei der Einrichtung.</li>
-      <li><strong>Netzwerkzugriff:</strong> für die Verbindung zum eingetragenen DICOM-Server.</li>
+      <li><strong>Kamera:</strong> zum Aufnehmen der Fotos und Videos und zum Scannen des QR-Codes bei der Einrichtung.</li>
+      <li><strong>Netzwerkzugriff:</strong> für die Verbindung zum eingetragenen Server.</li>
       <li><strong>Biometrie:</strong> für das Entsperren per Fingerabdruck oder Gesicht, wenn Sie es einschalten.</li>
-      <li><strong>Ausführung im Hintergrund und nach dem Gerätestart:</strong> damit Fotos aus dem Ausgang gesendet werden, sobald der Server wieder erreichbar ist.</li>
+      <li><strong>Ausführung im Hintergrund und nach dem Gerätestart:</strong> damit Aufnahmen aus dem Ausgang gesendet werden, sobald der Server wieder erreichbar ist.</li>
     </ul>
     <p>Die App greift nicht auf Kontakte, Standort, Mikrofon, Galerie oder andere Dateien des Geräts zu.</p>
 
@@ -110,7 +114,7 @@
     <hr class="rule">
 
     <h2>8. Speicherdauer und Löschung</h2>
-    <p>Fotos werden nach dem bestätigten Versand gelöscht. Nicht gesendete Fotos lassen sich im Ausgang der App einzeln löschen. Alle Daten der App, also Verbindungsdaten, PIN-Prüfwert und nicht gesendete Fotos, werden entfernt, wenn Sie die App deinstallieren oder in den Einstellungen des Geräts die Daten der App löschen.</p>
+    <p>Fotos und Videos werden nach dem bestätigten Versand gelöscht. Nicht gesendete Aufnahmen lassen sich im Ausgang der App löschen. Alle Daten der App, also Verbindungsdaten, PIN-Prüfwert und nicht gesendete Aufnahmen, werden entfernt, wenn Sie die App deinstallieren oder in den Einstellungen des Geräts die Daten der App löschen.</p>
 
     <hr class="rule">
 
@@ -126,7 +130,7 @@
     <hr class="rule">
 
     <h2>11. Stand</h2>
-    <p>November 2026, App-Fassung 0.4.0. Ändert sich die App so, dass diese Erklärung nicht mehr stimmt, wird die Erklärung vor der Veröffentlichung der neuen Fassung angepasst.</p>
+    <p>Dezember 2026, App-Fassung 0.7.0. Ändert sich die App so, dass diese Erklärung nicht mehr stimmt, wird die Erklärung vor der Veröffentlichung der neuen Fassung angepasst.</p>
   </div>
 </main>
 
